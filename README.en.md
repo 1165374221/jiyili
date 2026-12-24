@@ -15,7 +15,7 @@ Jiyili is a Chinese-language Windows desktop tool for preparing and reviewing sw
 
 1. Install [Node.js 24](https://nodejs.org/en/download) on Windows. Download `Jiyili-1.2.0-Windows.zip` from the [release assets](https://github.com/1165374221/jiyili/releases/latest).
 2. Extract the entire ZIP, run `start.bat` and open http://localhost:3001.
-3. Contact the WeChat official account **技毅力** privately for trial or licensing information. Paste the activation code on the original machine. Offline use is supported after activation.
+3. For trials, licensing or technical support, email [tcfjuzhu@outlook.com](mailto:tcfjuzhu@outlook.com) or contact **技毅力** on WeChat. Paste the activation code on the original machine. Offline use is supported after activation.
 
 This repository contains documentation and releases for a proprietary application. GitHub's source archives contain only the showcase files. Redistribution and resale require permission.
 

@@ -6,7 +6,11 @@
 
 **[下载 v1.2.0 授权版](https://github.com/1165374221/jiyili/releases/latest)**　·　[使用指南](GUIDE.md)　·　[问题反馈](https://github.com/1165374221/jiyili/issues/new/choose)　·　[作者网站](https://jyl.tcfjuzhu.xyz/)
 
-> Windows · 需安装 [Node.js 24](https://nodejs.org/zh-cn/download) · 需机器码激活。请在微信搜索公众号 **技毅力** 咨询试用或授权。请勿在公开 Issue 中提交机器码、授权码或真实设备配置。
+> Windows · 需安装 [Node.js 24](https://nodejs.org/zh-cn/download) · 需机器码激活。
+>
+> **试用、授权与技术支持** · [tcfjuzhu@outlook.com](mailto:tcfjuzhu@outlook.com) · 微信公众号 **技毅力**
+>
+> 请勿在公开 Issue 中提交机器码、授权码或真实设备配置。
 
 ![技毅力交换机配置工具，华为 S5700 的 1 至 8 号端口加入 VLAN 20，右侧显示生成的命令](images/workspace.png)
 
